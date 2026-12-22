@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 dataset/raw/
 *.part
+dataset/talis_2024_teachers.csv.gz

@@ -64,7 +64,7 @@ pip install -r requirements.txt
 python dataset/download_data.py
 ```
 
-The command checks the four files in `dataset/`. If a file is missing, it downloads the official archive from the OECD server, selects the respondents and variables of the study and saves the file under the name that the notebooks expect. No file has to be moved by hand. To prepare all four files again from the official archives (about 170 MB, several minutes depending on the connection), run:
+This step is required: the largest file, `talis_2024_teachers.csv.gz`, is not stored in the repository because of its size, and notebooks 05 and 06 need it. The other three files are included. The command checks the four files in `dataset/`. If a file is missing, it downloads the official archive from the OECD server, selects the respondents and variables of the study and saves the file under the name that the notebooks expect. The download takes several minutes, depending on the connection. No file has to be moved by hand. To prepare all four files again from the official archives (about 170 MB), run:
 
 ```bash
 python dataset/download_data.py --rebuild
@@ -79,7 +79,7 @@ dataset/
 ├── talis_starting_strong_2024_staff.csv.gz
 ├── talis_starting_strong_2024_leaders.csv.gz
 ├── talis_starting_strong_2018_staff.csv.gz
-├── talis_2024_teachers.csv.gz
+├── talis_2024_teachers.csv.gz                    created by download_data.py
 ├── processed/                                    files written by the notebooks
 └── raw/                                          official archives, only after a download
 ```
