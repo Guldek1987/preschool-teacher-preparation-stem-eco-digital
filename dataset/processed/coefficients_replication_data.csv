@@ -1,0 +1,7 @@
+Test,Data,Association,Beta (SD),CI low,CI high,p,p (Holm),Conclusion
+R1,TALIS SS 2018,Numeracy practices on training in mathematics,0.18859422132844084,0.09796366098681568,0.279224781670066,4.531014204346544e-05,0.00013593042613039633,supported
+R2,TALIS SS 2018,Numeracy practices on PD in mathematics,0.10013981420611398,0.011128282702653466,0.18915134570957448,0.027451249604135093,0.027451249604135093,supported
+R3,"TALIS 2024, 55 systems",Digital self-efficacy on preparation in digital tools,0.44238960599859495,0.4245421896715668,0.4602370223256231,0.0,0.0,supported
+R4,"TALIS 2024, 55 systems",Digital self-efficacy on professional learning in digital tools,0.3788497531416241,0.3598113906015749,0.3978881156816733,0.0,0.0,supported
+R5,"TALIS 2024, Kazakhstan",Digital self-efficacy on preparation in digital tools,0.40231049927363893,0.312814555946278,0.49180644260099987,1.242841140215704e-18,4.971364560862816e-18,supported
+R6,"TALIS 2024, Kazakhstan",Digital self-efficacy on professional learning in digital tools,0.20844289327796917,0.08995227391841226,0.32693351263752607,0.0005648878954382676,0.0011297757908765352,supported
