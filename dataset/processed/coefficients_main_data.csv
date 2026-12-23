@@ -1,11 +1,11 @@
 Coefficient,Association,Beta (SD),CI low,CI high,p (Holm),Specifications,Conclusion
-H2a-T,Digital self-efficacy on training in digital tools,0.34573575199433515,0.2860646367119132,0.4054068672767571,4.1411492370628996e-29,7 of 7,"supported, robust"
-H2a-P,Digital self-efficacy on PD in digital tools,0.34430003787799013,0.2833852286318996,0.4052148471240807,8.00050106510557e-28,7 of 7,"supported, robust"
-H2b-T,Numeracy practices on training in content areas,0.03322125782538904,-0.06433978037023712,0.1307822960210152,0.5045073160884775,1 of 7,not supported
-H2b-P,Numeracy practices on PD in content areas,0.13311782807785644,0.05925503121747684,0.20698062493823605,0.0008236962549679283,7 of 7,"supported, robust"
-H2c-T,Importance of environment on training in environment,0.1568202771300733,0.0920022917313433,0.22163826252880328,8.46419278605878e-06,7 of 7,"supported, robust"
-H2c-P,Importance of environment on PD in environment,0.13949188590313577,0.07086600780211379,0.20811776400415777,0.0002033121039195264,7 of 7,"supported, robust"
-H3-ST,Overall self-efficacy on all three areas in training,0.13257282788749566,0.03697929787470432,0.228166357900287,0.0196911898205922,5 of 7,"supported, sensitive"
-H3-SP,Overall self-efficacy on all three areas in PD,0.08376888891503277,0.00021440218987335558,0.16732337564019217,0.04941083576101109,2 of 7,"supported, sensitive"
-H3-NT,Numeracy practices on all three areas in training,0.13391686319135815,0.03395076755525833,0.23388295882745797,0.0196911898205922,5 of 7,"supported, sensitive"
-H3-NP,Numeracy practices on all three areas in PD,0.1379496447617668,0.043798437330415566,0.23210085219311805,0.01632681804546091,5 of 7,"supported, sensitive"
+H2a-T,Digital self-efficacy on training in digital tools,0.34573575199433515,0.28606463671191296,0.40540686727675734,4.1411492370650335e-29,7 of 7,"supported, robust"
+H2a-P,Digital self-efficacy on PD in digital tools,0.3443000378779896,0.28338522863189924,0.4052148471240799,8.000501065103736e-28,7 of 7,"supported, robust"
+H2b-T,Numeracy practices on training in content areas,0.03322125782538794,-0.06433978037023864,0.13078229602101454,0.5045073160884934,1 of 7,not supported
+H2b-P,Numeracy practices on PD in content areas,0.13311782807785674,0.05925503121747697,0.20698062493823652,0.0008236962549679301,7 of 7,"supported, robust"
+H2c-T,Importance of environment on training in environment,0.15682027713007332,0.09200229173134339,0.22163826252880325,8.464192786058544e-06,7 of 7,"supported, robust"
+H2c-P,Importance of environment on PD in environment,0.13949188590313563,0.07086600780211379,0.2081177640041575,0.0002033121039195231,7 of 7,"supported, robust"
+H3-ST,Overall self-efficacy on all three areas in training,0.13257282788749464,0.03697929787470319,0.22816635790028608,0.019691189820593598,5 of 7,"supported, sensitive"
+H3-SP,Overall self-efficacy on all three areas in PD,0.08376888891503237,0.00021440218987300863,0.16732337564019173,0.04941083576101202,2 of 7,"supported, sensitive"
+H3-NT,Numeracy practices on all three areas in training,0.13391686319135818,0.03395076755525815,0.2338829588274582,0.019691189820593598,5 of 7,"supported, sensitive"
+H3-NP,Numeracy practices on all three areas in PD,0.13794964476176744,0.043798437330416176,0.2321008521931187,0.01632681804546027,5 of 7,"supported, sensitive"
