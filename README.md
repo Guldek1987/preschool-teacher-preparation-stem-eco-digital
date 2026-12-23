@@ -18,7 +18,7 @@ The study is a statistical analysis of survey data. It uses design-based estimat
 - **Preparation is associated with the outcome of the same area.** The association is strongest for digital tools: +0.35 SD in digital self-efficacy, positive in all 14 education systems.
 - **The digital association is reproduced elsewhere.** It appears among lower-secondary teachers in 55 education systems (+0.44 SD) and in Kazakhstan (+0.40 SD).
 - **Evidence on STEM subjects is partial.** Preparation in mathematics is associated with numeracy practices on average over eight systems, but not in every system.
-- **No separate gain from combining the three areas is established.**
+- **Combining the areas is related to practice in one case only.** Recent professional development that covered all three areas is associated with more frequent numeracy practices beyond the sum of the single areas (+0.34 SD). No such gain is found for initial training or for overall self-efficacy. This analysis was added after the first results were known.
 
 All results are associations in cross-sectional self-reports. They do not show causal effects, and no child outcomes were measured.
 
@@ -134,7 +134,8 @@ OECD (2025), *Results from TALIS Starting Strong 2024*, [doi:10.1787/20af08c0-en
 | Main model | Weighted regression of the standardised outcome on initial training and recent PD in the area, breadth of all other preparation, participation indicators, education, experience, role and system fixed effects |
 | Differences between systems | System-specific estimates, DerSimonian–Laird random-effects meta-analysis, prediction intervals |
 | Preparation profiles | Latent class analysis of six indicators |
-| Sensitivity | Seven specifications, multiple imputation, leave-one-system-out, E-values, within-system standardisation |
+| Combination of areas | Full-factorial model with all products of the three areas; self-efficacy without the item on digital tools |
+| Sensitivity | Seven specifications, multiple imputation, leave-one-system-out, E-values, within-system standardisation, three estimators on identical samples, six treatments of values missing by design |
 | Comparability of scales | Multi-group confirmatory factor analysis |
 | Multiple testing | Holm correction within each family of tests |
 
@@ -205,9 +206,30 @@ For mathematics the coefficients differ between systems, and the random-effects 
 
 *Figure 11. Preparation, professional learning and need in digital tools, 55 education systems.*
 
-### 5. No separate gain from combining the three areas
+### 5. Combining the three areas: a gain for recent PD and numeracy practices only
 
-Coverage of all three areas has positive coefficients in the main specification (+0.08 to +0.14 SD). They lose significance in some specifications and are indistinguishable from zero once all pairwise combinations are included.
+| Outcome | Preparation | Beyond the sum of the areas (SD) | p (Holm) | All three areas against none (SD) |
+|---|---|---|---:|---|
+| Self-efficacy (nine items) | Initial training | +0.467 [0.159, 0.774] | 0.009 | −0.037 [−0.155, 0.082] |
+| Self-efficacy (nine items) | Recent PD | +0.041 [−0.143, 0.224] | 0.664 | +0.069 [−0.016, 0.153] |
+| Numeracy practices | Initial training | +0.182 [−0.111, 0.475] | 0.448 | +0.107 [−0.008, 0.222] |
+| Numeracy practices | Recent PD | **+0.342** [0.153, 0.531] | 0.002 | **+0.243** [0.156, 0.330] |
+
+*Full-factorial model with all products of the three areas, 95 % confidence intervals in brackets. Self-efficacy is scored without the item on digital tools, which is the outcome of digital preparation.*
+
+For recent PD and numeracy practices the gain is above zero in all seven specifications and without any single system. It comes from the pairs that include content areas, not from a specific effect of all three. For initial training and self-efficacy the products only offset negative coefficients of single areas, so staff with all three areas do not differ from staff with none.
+
+![Outcomes by pattern of areas covered](figures/14_Outcomes_by_pattern_of_areas_covered.png)
+
+*Figure 14. Self-efficacy and numeracy practices by pattern of areas covered, relative to staff with none of the three areas: (a) initial training; (b) recent PD.*
+
+### 6. Checks of the conclusions
+
+| Check | Result |
+|---|---|
+| Regressions and mixed models on identical samples | Same conclusions for five of the six main coefficients; the sample changes the mixed models by at most 0.007 SD |
+| Self-efficacy without the item on digital tools | The coefficient of digital training falls from 0.089 to 0.040 SD and is no longer different from zero |
+| Six treatments of values missing by design | The main coefficients change by at most 0.016 SD |
 
 ## Repository structure
 
@@ -228,9 +250,9 @@ Coverage of all three areas has positive coefficients in the main specification 
 | [`03_preparation_self_efficacy_and_practices`](notebooks/03_preparation_self_efficacy_and_practices.ipynb) | Nested regressions, specificity, meta-analysis, mixed models, mediation, integration |
 | [`04_robustness_and_sensitivity`](notebooks/04_robustness_and_sensitivity.ipynb) | Alternative specifications, imputation, leave-one-system-out, E-values |
 | [`05_replication_stem_and_kazakhstan`](notebooks/05_replication_stem_and_kazakhstan.ipynb) | STEM subjects in 2018; Kazakhstan and 55 systems in 2024 |
-| [`06_measurement_invariance_and_synthesis`](notebooks/06_measurement_invariance_and_synthesis.ipynb) | Measurement invariance, within-system standardisation, synthesis |
+| [`06_measurement_invariance_and_synthesis`](notebooks/06_measurement_invariance_and_synthesis.ipynb) | Measurement invariance, within-system standardisation, synthesis, additional checks of the conclusions |
 
-Tables and figures carry the numbers used in the article. Files that start with `S` are supplementary results of the notebooks.
+Files that start with `S` are supplementary results of the notebooks. The Supplementary Materials of the article link its tables and figures to these files.
 
 <details>
 <summary><b>Result tables in <code>artifacts/</code></b></summary>
@@ -252,8 +274,9 @@ Tables and figures carry the numbers used in the article. Files that start with 
 | 15 | [`Table_15_kazakhstan_benchmark.csv`](artifacts/Table_15_kazakhstan_benchmark.csv) | Digital tools: Kazakhstan, Uzbekistan, Azerbaijan and the average of 55 systems | 05 |
 | 16 | [`Table_16_replication_55_systems_kazakhstan.csv`](artifacts/Table_16_replication_55_systems_kazakhstan.csv) | Associations in 55 systems and in Kazakhstan | 05 |
 | 17 | [`Table_17_evidence_synthesis.csv`](artifacts/Table_17_evidence_synthesis.csv) | Associations across the three data sets | 06 |
+| 18 | [`Table_18_h3_final_assessment.csv`](artifacts/Table_18_h3_final_assessment.csv) | Combination of the three areas, full-factorial model | 06 |
 
-Tables 2 and 6 of the article describe the data sets and the model specifications; they contain no estimates and have no file here.
+Numbers 2 and 6 belong to descriptions of the data sets and of the models, which contain no estimates and have no file here.
 
 </details>
 
@@ -275,6 +298,7 @@ Tables 2 and 6 of the article describe the data sets and the model specification
 | 11 | [`11_Digital_tools_in_teacher_preparation_55_systems.png`](figures/11_Digital_tools_in_teacher_preparation_55_systems.png) |
 | 12 | [`12_System-specific_coefficients_55_systems.png`](figures/12_System-specific_coefficients_55_systems.png) |
 | 13 | [`13_Evidence_synthesis_across_three_data_sets.png`](figures/13_Evidence_synthesis_across_three_data_sets.png) |
+| 14 | [`14_Outcomes_by_pattern_of_areas_covered.png`](figures/14_Outcomes_by_pattern_of_areas_covered.png) |
 | S1 | [`S1_Item_non-response_by_education_system.png`](figures/S1_Item_non-response_by_education_system.png) |
 | S2 | [`S2_Distributions_of_the_outcomes.png`](figures/S2_Distributions_of_the_outcomes.png) |
 | S3 | [`S3_Number_of_areas_covered_by_education_system.png`](figures/S3_Number_of_areas_covered_by_education_system.png) |
@@ -285,6 +309,8 @@ Tables 2 and 6 of the article describe the data sets and the model specification
 | S8 | [`S8_Outcomes_by_number_of_areas_covered.png`](figures/S8_Outcomes_by_number_of_areas_covered.png) |
 | S9 | [`S9_Outcomes_of_preparation_profiles.png`](figures/S9_Outcomes_of_preparation_profiles.png) |
 | S10 | [`S10_Factor_loadings_across_systems.png`](figures/S10_Factor_loadings_across_systems.png) |
+| S13 | [`S13_Three_estimators_on_identical_samples.png`](figures/S13_Three_estimators_on_identical_samples.png) |
+| S14 | [`S14_Treatments_of_structural_missing_values.png`](figures/S14_Treatments_of_structural_missing_values.png) |
 
 </details>
 
@@ -295,7 +321,7 @@ Tables 2 and 6 of the article describe the data sets and the model specification
 - Digital self-efficacy and environmental orientation of preschool staff are measured with one item each.
 - The environmental association rests on one data set.
 - Metric invariance of the numeracy scale is borderline; scalar invariance is rejected for all scales.
-- The hypotheses were not pre-registered, and the replication tests were formulated after exploratory analyses of the same files.
+- The hypotheses were not pre-registered, the replication tests were formulated after exploratory analyses of the same files, and the final assessment of the combination of areas was added after the first results were known.
 
 ## Citation
 
