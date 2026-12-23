@@ -230,6 +230,7 @@ For recent PD and numeracy practices the gain is above zero in all seven specifi
 | Regressions and mixed models on identical samples | Same conclusions for five of the six main coefficients; the sample changes the mixed models by at most 0.007 SD |
 | Self-efficacy without the item on digital tools | The coefficient of digital training falls from 0.089 to 0.040 SD and is no longer different from zero |
 | Six treatments of values missing by design | The main coefficients change by at most 0.016 SD |
+| Reproduction from a clean copy | With the packages of `requirements.txt`, all 16 result tables, the analytic files and all 26 figures are identical to the published ones |
 
 ## Repository structure
 
